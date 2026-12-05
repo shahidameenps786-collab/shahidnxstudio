@@ -1133,3 +1133,203 @@ body.no-scroll {
         font-size: 1.05rem;
     }
 }
+
+/* ==========================================================
+   ShahidNXStudio — responsive refinements
+   Appended overrides: preserves the existing desktop styling.
+   ========================================================== */
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+}
+
+img,
+video,
+iframe,
+svg {
+    max-width: 100%;
+}
+
+@media (max-width: 768px) {
+    .navbar,
+    .navbar.scrolled {
+        padding: 1rem 5%;
+    }
+
+    .logo {
+        font-size: 1.25rem;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 7.5rem 5% 3rem;
+    }
+
+    .hero-content {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2rem;
+    }
+
+    .hero-text,
+    .hero-image-container,
+    .about-text,
+    .about-image {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .hero-text .headline {
+        font-size: clamp(2.2rem, 9vw, 3.2rem);
+        overflow-wrap: anywhere;
+    }
+
+    .hero-text .subtext {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .image-wrapper {
+        width: min(100%, 340px);
+    }
+
+    .section-container {
+        width: 100%;
+        padding: 4rem 5%;
+    }
+
+    .about-content,
+    .contact-content {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2rem;
+    }
+
+    .about-content {
+        gap: 1.75rem;
+    }
+
+    .about-text h2 {
+        text-align: center;
+    }
+
+    .about-text p {
+        font-size: 1rem;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.25rem;
+        padding: 2.5rem 0;
+    }
+
+    .services-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .service-card {
+        padding: 2rem 1.5rem;
+    }
+
+    .contact-content {
+        padding: 1.5rem;
+    }
+
+    .contact-info h3 {
+        font-size: clamp(1.7rem, 7vw, 2.3rem);
+    }
+
+    .contact-link {
+        min-width: 0;
+        overflow-wrap: anywhere;
+        font-size: 1rem;
+        padding: 1rem;
+    }
+
+    .projects-scroller {
+        max-width: 100%;
+        touch-action: pan-x pan-y;
+    }
+
+    .project-card {
+        flex-basis: min(82vw, 320px);
+    }
+
+    .project-overlay {
+        opacity: 1;
+        backdrop-filter: none;
+    }
+
+    .project-overlay .btn {
+        opacity: 1;
+        transform: none;
+    }
+
+    .project-card:hover,
+    .project-card:focus-visible {
+        translate: none;
+        scale: 1;
+    }
+
+    .project-card:hover .project-img-wrapper img,
+    .project-card:hover .project-img-wrapper video {
+        transform: none;
+    }
+
+    .contact-form,
+    .contact-form form {
+        min-width: 0;
+        width: 100%;
+    }
+
+    input,
+    textarea {
+        min-width: 0;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    h2 {
+        font-size: clamp(1.8rem, 8vw, 2.2rem);
+    }
+
+    .hero {
+        padding-top: 6.5rem;
+    }
+
+    .hero-text .headline {
+        font-size: clamp(2rem, 10vw, 2.6rem);
+    }
+
+    .hero-buttons {
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn {
+        max-width: 100%;
+    }
+
+    .features-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .contact-content {
+        padding: 1.1rem;
+    }
+
+    .projects-footer {
+        align-items: center;
+    }
+
+    footer {
+        padding: 3rem 5% 1.5rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .image-wrapper.glow-effect.floating-anim {
+        animation: none;
+    }
+}
+
